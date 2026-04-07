@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAPLINK - Integration Health Monitor para Consultorias SAP</title>
+    <meta name="description" content="Monitore integracoes SAP de todos os seus clientes em tempo real. Diagnostico com IA, alertas automaticos e relatorios white-label para consultorias SAP.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">&#9670;</span> SAPLINK
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#problema">O Problema</a>
+                <a href="#como-funciona">Como Funciona</a>
+                <a href="#funcionalidades">Funcionalidades</a>
+                <a href="#para-quem">Para Quem</a>
+                <a href="#planos">Planos</a>
+                <a href="#roadmap">Roadmap</a>
+                <a href="#lista-espera" class="nav-cta">Lista de Espera</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="badge-dev">
+                <span class="badge-dot"></span> Em Desenvolvimento
+            </div>
+            <h1 class="hero-title">
+                Pare de <span class="gradient-text">apagar incendios</span> no SAP dos seus clientes
+            </h1>
+            <p class="hero-sub">
+                Monitore as integracoes SAP de todos os seus clientes em um unico painel.
+                Saiba do problema antes do cliente ligar. Diagnostico com IA em portugues,
+                alertas em tempo real e relatorios com a sua marca.
+            </p>
+            <div class="hero-actions">
+                <a href="#lista-espera" class="btn btn-primary btn-lg">Entrar na Lista de Espera</a>
+                <a href="#como-funciona" class="btn btn-ghost btn-lg">Como Funciona</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">80%</span>
+                    <span class="hero-stat-label">menos tempo em diagnostico</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">~R$0,12</span>
+                    <span class="hero-stat-label">por analise de IA</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">30s</span>
+                    <span class="hero-stat-label">atualizacao do dashboard</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O PROBLEMA -->
+    <section class="section" id="problema">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O Problema</span>
+                <h2 class="section-title">As 5 dores que toda consultoria SAP conhece</h2>
+                <p class="section-sub">Voce reconhece alguma dessas situacoes no seu dia a dia?</p>
+            </div>
+
+            <div class="pain-grid">
+                <div class="pain-card reveal">
+                    <div class="pain-icon">&#128680;</div>
+                    <h3>Voce descobre pelo cliente</h3>
+                    <p class="pain-before"><strong>Hoje:</strong> O cliente liga as 14h numa sexta: "as notas fiscais pararam de sair, tem caminhao parado." Voce abandona tudo e passa 3 horas investigando.</p>
+                    <p class="pain-after"><strong>Com SAPLINK:</strong> As 11h, antes do cliente perceber, voce recebe no WhatsApp: "Sistema fiscal do Cliente X com 100% de falha desde 10:47. Causa provavel: certificado invalido."</p>
+                </div>
+                <div class="pain-card reveal">
+                    <div class="pain-icon">&#9200;</div>
+                    <h3>Diagnostico consome horas do senior</h3>
+                    <p class="pain-before"><strong>Hoje:</strong> Cada erro SAP tem linguagem propria — dumps ABAP, status de IDoc, codigo de retorno de BAPI. So consultor senior sabe interpretar. Horas de trabalho nao escalavel.</p>
+                    <p class="pain-after"><strong>Com SAPLINK:</strong> A IA le o erro e entrega em portugues: "Campo CHARG nao enviado pelo Protheus. Acesse MB1C, verifique material X-482." Qualquer junior resolve.</p>
+                </div>
+                <div class="pain-card reveal">
+                    <div class="pain-icon">&#128065;</div>
+                    <h3>Caixa preta entre visitas</h3>
+                    <p class="pain-before"><strong>Hoje:</strong> Voce visita o cliente uma vez por mes. O que aconteceu nos outros 29 dias? Ninguem sabe. Problemas crescem silenciosamente.</p>
+                    <p class="pain-after"><strong>Com SAPLINK:</strong> Painel com todos os clientes atualizado a cada 30 segundos. Score verde, amarelo ou vermelho. Priorize antes que exploda.</p>
+                </div>
+                <div class="pain-card reveal">
+                    <div class="pain-icon">&#128200;</div>
+                    <h3>"O que voce faz mesmo?"</h3>
+                    <p class="pain-before"><strong>Hoje:</strong> O cliente paga R$8.000/mes de fee e nao ve o que recebe. Na renovacao, questiona o valor. Conversa dificil.</p>
+                    <p class="pain-after"><strong>Com SAPLINK:</strong> Relatorio PDF mensal com sua logo: alertas resolvidos, score antes/depois, problemas evitados. O fee vira investimento com ROI visivel.</p>
+                </div>
+                <div class="pain-card reveal">
+                    <div class="pain-icon">&#128640;</div>
+                    <h3>Migracao S/4HANA vira pesadelo</h3>
+                    <p class="pain-before"><strong>Hoje:</strong> Analise manual de centenas de customizacoes. Meses so de levantamento. Surpresas no meio do projeto.</p>
+                    <p class="pain-after"><strong>Com SAPLINK:</strong> O sistema ja monitorou o ambiente por meses. Sabe quais customizacoes existem, quais sao usadas e quais estao mortas. Analise pre-migracao em dias.</p>
+                </div>
+            </div>
+
+            <!-- Tabela Antes x Depois -->
+            <div class="comparison-table reveal">
+                <h3 class="comparison-title">Resumo: Antes vs Depois</h3>
+                <div class="comparison-grid">
+                    <div class="comparison-header">Dor</div>
+                    <div class="comparison-header comparison-bad">Sem SAPLINK</div>
+                    <div class="comparison-header comparison-good">Com SAPLINK</div>
+
+                    <div class="comparison-cell">Visibilidade</div>
+                    <div class="comparison-cell comparison-bad">Cliente avisa o problema</div>
+                    <div class="comparison-cell comparison-good">Voce avisa o cliente</div>
+
+                    <div class="comparison-cell">Diagnostico</div>
+                    <div class="comparison-cell comparison-bad">Horas do senior</div>
+                    <div class="comparison-cell comparison-good">Minutos do junior</div>
+
+                    <div class="comparison-cell">Entre visitas</div>
+                    <div class="comparison-cell comparison-bad">Caixa preta</div>
+                    <div class="comparison-cell comparison-good">Painel em tempo real</div>
+
+                    <div class="comparison-cell">Prova de valor</div>
+                    <div class="comparison-cell comparison-bad">"O que voce faz mesmo?"</div>
+                    <div class="comparison-cell comparison-good">Relatorio mensal com ROI</div>
+
+                    <div class="comparison-cell">Migracao SAP</div>
+                    <div class="comparison-cell comparison-bad">Surpresa no meio do projeto</div>
+                    <div class="comparison-cell comparison-good">Analise completa antes de comecar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section section-dark" id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Como Funciona</span>
+                <h2 class="section-title">3 passos. Sem invasao. Sem risco.</h2>
+                <p class="section-sub">O SAPLINK nao modifica o SAP do seu cliente. Apenas le dados via conexoes nativas (RFC).</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">&#128230;</div>
+                    <h3>Instale o Agente</h3>
+                    <p>Um container Docker leve instalado no servidor do cliente. Sem alterar nada no SAP. Configuracao em menos de 30 minutos.</p>
+                    <div class="step-detail">
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">RFC</span>
+                        <span class="tech-tag">Read-only</span>
+                    </div>
+                </div>
+                <div class="step-connector">&#10132;</div>
+                <div class="step-card reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">&#128225;</div>
+                    <h3>Monitore Automaticamente</h3>
+                    <p>O agente coleta dados a cada 30 segundos: erros, filas, crashes, certificados. Envia para a nuvem SAPLINK de forma segura.</p>
+                    <div class="step-detail">
+                        <span class="tech-tag">8 Conectores</span>
+                        <span class="tech-tag">TLS/SSL</span>
+                        <span class="tech-tag">Real-time</span>
+                    </div>
+                </div>
+                <div class="step-connector">&#10132;</div>
+                <div class="step-card reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">&#128276;</div>
+                    <h3>Receba Alertas e Diagnosticos</h3>
+                    <p>Dashboard multi-cliente, alertas no WhatsApp/email, diagnostico com IA em portugues. Tudo com a sua marca.</p>
+                    <div class="step-detail">
+                        <span class="tech-tag">IA Claude</span>
+                        <span class="tech-tag">WhatsApp</span>
+                        <span class="tech-tag">White-label</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arquitetura -->
+            <div class="architecture reveal">
+                <h3 class="architecture-title">Arquitetura Simplificada</h3>
+                <div class="arch-diagram">
+                    <div class="arch-layer">
+                        <div class="arch-label">Cliente Final</div>
+                        <div class="arch-boxes">
+                            <div class="arch-box arch-sap">SAP ECC/S4</div>
+                            <div class="arch-box arch-legacy">Protheus</div>
+                            <div class="arch-box arch-legacy">WMS</div>
+                            <div class="arch-box arch-legacy">Mastersaf</div>
+                        </div>
+                        <div class="arch-arrow">&#8595;</div>
+                        <div class="arch-box arch-agent">Agente Docker (RFC read-only)</div>
+                    </div>
+                    <div class="arch-arrow-big">&#8595; TLS/SSL</div>
+                    <div class="arch-layer">
+                        <div class="arch-label">Nuvem SAPLINK</div>
+                        <div class="arch-boxes">
+                            <div class="arch-box arch-cloud">Health Monitor</div>
+                            <div class="arch-box arch-cloud">Motor IA</div>
+                            <div class="arch-box arch-cloud">Alertas</div>
+                            <div class="arch-box arch-cloud">Relatorios</div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow-big">&#8595;</div>
+                    <div class="arch-layer">
+                        <div class="arch-label">Consultoria</div>
+                        <div class="arch-boxes">
+                            <div class="arch-box arch-portal">Portal Multi-Cliente</div>
+                            <div class="arch-box arch-portal">WhatsApp / Email</div>
+                            <div class="arch-box arch-portal">PDF White-label</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="arch-note">
+                    <strong>8 conectores nativos:</strong> SAP ECC, S/4HANA, RISE, Protheus, WMS, Mastersaf, CNAB bancario, REST generico.
+                    <br><strong>Nao-invasivo:</strong> O agente usa chamadas RFC padrao do SAP para leitura. Nao modifica dados, nao precisa de certificacao SAP.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FUNCIONALIDADES -->
+    <section class="section" id="funcionalidades">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Funcionalidades</span>
+                <h2 class="section-title">8 modulos. Tudo que sua consultoria precisa.</h2>
+                <p class="section-sub">Cada modulo resolve uma dor real do dia a dia da consultoria SAP.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#128167;</div>
+                    <div class="feature-badge">Core</div>
+                    <h3>Health Score</h3>
+                    <p>Pontuacao de 0 a 100 para cada cliente, calculada em tempo real. Combina 4 dimensoes: disponibilidade, performance, erros e compliance. Visualizacao em anel com delta semanal.</p>
+                    <ul class="feature-list">
+                        <li>Score por integracao individual</li>
+                        <li>Historico de tendencia</li>
+                        <li>5 faixas com acoes recomendadas</li>
+                        <li>Delta semanal automatico</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#128187;</div>
+                    <div class="feature-badge">Core</div>
+                    <h3>Dashboard Multi-Cliente</h3>
+                    <p>Visao unificada de todos os seus clientes em uma tela. Saiba em 5 segundos quem precisa de atencao. Filtre por score, status, tipo de erro.</p>
+                    <ul class="feature-list">
+                        <li>Visao agregada de todos os clientes</li>
+                        <li>Drill-down por cliente e integracao</li>
+                        <li>Mapa de calor de erros (24h)</li>
+                        <li>Log stream em tempo real</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card feature-card-highlight reveal">
+                    <div class="feature-icon">&#129302;</div>
+                    <div class="feature-badge feature-badge-ai">IA</div>
+                    <h3>Motor de IA Diagnostica</h3>
+                    <p>Alimentado por IA Claude. Transforma erros tecnicos em diagnosticos em portugues com causa raiz, passos de correcao e prevencao. Custo: ~R$0,12 por analise.</p>
+                    <ul class="feature-list">
+                        <li>6 analises pre-configuradas</li>
+                        <li>Campo livre para qualquer pergunta</li>
+                        <li>Contexto do ambiente injetado automaticamente</li>
+                        <li>Resposta em portugues, linguagem acessivel</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#128270;</div>
+                    <div class="feature-badge">Audit</div>
+                    <h3>Dead Code Scanner</h3>
+                    <p>Identifica objetos ABAP que ninguem usa. Estudos mostram que ate 60% do codigo customizado do SAP esta morto. Classifica como aposentar, revisar ou manter.</p>
+                    <ul class="feature-list">
+                        <li>4 classificacoes com criterios claros</li>
+                        <li>Master Data Audit (5 entidades SAP)</li>
+                        <li>Relatorio de impacto pre-migracao</li>
+                        <li>Priorizado por risco e frequencia</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#128276;</div>
+                    <div class="feature-badge">Ops</div>
+                    <h3>Alertas & SLA</h3>
+                    <p>9 tipos de alerta com trigger, severidade e cooldown configuravel. Escalacao automatica em 5 etapas. Entrega via WhatsApp, email e dashboard.</p>
+                    <ul class="feature-list">
+                        <li>WhatsApp, email e push no dashboard</li>
+                        <li>Escalacao automatica por severidade</li>
+                        <li>Cooldown anti-flood configuravel</li>
+                        <li>SLA por integracao e por cliente</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#128196;</div>
+                    <div class="feature-badge">Business</div>
+                    <h3>Relatorios White-label</h3>
+                    <p>PDF mensal com a logo da sua consultoria para entregar ao cliente final. 6 tipos de relatorio. A consultoria aparece como autora do diagnostico.</p>
+                    <ul class="feature-list">
+                        <li>Logo, cores e nome da consultoria</li>
+                        <li>6 modelos de relatorio</li>
+                        <li>Geracao automatica mensal</li>
+                        <li>Exportacao em PDF profissional</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#128640;</div>
+                    <div class="feature-badge">Migration</div>
+                    <h3>Modo Migracao S/4HANA</h3>
+                    <p>Alem do monitoramento continuo, modo pontual para diagnostico antes de uma migracao. Lista priorizada do que precisa ser ajustado, com estimativa de esforco.</p>
+                    <ul class="feature-list">
+                        <li>Analise pre-migracao automatizada</li>
+                        <li>Customizacoes usadas vs mortas</li>
+                        <li>Estimativa de esforco por item</li>
+                        <li>Relatorio executivo para o cliente</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-icon">&#127969;</div>
+                    <div class="feature-badge">Platform</div>
+                    <h3>Multi-Tenancy</h3>
+                    <p>Cada consultoria e um tenant isolado. Gerencie todos os clientes em um painel. Controle de acesso por papel: Admin, Consultor, Viewer.</p>
+                    <ul class="feature-list">
+                        <li>Isolamento total de dados (RLS)</li>
+                        <li>4 papeis de acesso</li>
+                        <li>Onboarding self-service de clientes</li>
+                        <li>Billing integrado por plano</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARA QUEM -->
+    <section class="section section-dark" id="para-quem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Para Quem</span>
+                <h2 class="section-title">Feito para consultorias SAP. Nao para enterprises.</h2>
+                <p class="section-sub">O SAPLINK e uma ferramenta B2B2B: voce vende para a consultoria, que usa com os clientes dela.</p>
+            </div>
+
+            <div class="audience-grid">
+                <div class="audience-card reveal">
+                    <h3>Perfil Ideal</h3>
+                    <div class="audience-profile">
+                        <div class="audience-item">
+                            <span class="audience-label">Tamanho</span>
+                            <span class="audience-value">5 a 50 consultores</span>
+                        </div>
+                        <div class="audience-item">
+                            <span class="audience-label">Clientes</span>
+                            <span class="audience-value">PMEs brasileiras (industria, distribuicao, agro)</span>
+                        </div>
+                        <div class="audience-item">
+                            <span class="audience-label">Modelo</span>
+                            <span class="audience-value">Fee mensal recorrente com os clientes</span>
+                        </div>
+                        <div class="audience-item">
+                            <span class="audience-label">Dor principal</span>
+                            <span class="audience-value">Gerenciar multiplos clientes sem ferramenta propria</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="audience-card reveal">
+                    <h3>Beneficios para a Consultoria</h3>
+                    <ul class="benefit-list">
+                        <li><span class="benefit-icon">&#10003;</span> Atende mais clientes sem contratar mais consultores</li>
+                        <li><span class="benefit-icon">&#10003;</span> Transforma reativo em proativo — liga pro cliente antes dele ligar</li>
+                        <li><span class="benefit-icon">&#10003;</span> Junior resolve o que so senior resolvia</li>
+                        <li><span class="benefit-icon">&#10003;</span> Relatorio mensal automatico com sua marca</li>
+                        <li><span class="benefit-icon">&#10003;</span> Renovacao de contrato mais facil com ROI visivel</li>
+                        <li><span class="benefit-icon">&#10003;</span> Diferencial competitivo real</li>
+                    </ul>
+                </div>
+
+                <div class="audience-card reveal">
+                    <h3>Beneficios para o Cliente Final</h3>
+                    <ul class="benefit-list">
+                        <li><span class="benefit-icon">&#10003;</span> Problemas resolvidos antes de impactar operacao</li>
+                        <li><span class="benefit-icon">&#10003;</span> Transparencia total sobre a saude do SAP</li>
+                        <li><span class="benefit-icon">&#10003;</span> Menos paradas de sistema</li>
+                        <li><span class="benefit-icon">&#10003;</span> Relatorio claro, sem jargao tecnico</li>
+                        <li><span class="benefit-icon">&#10003;</span> Consultoria proativa, nao reativa</li>
+                        <li><span class="benefit-icon">&#10003;</span> Seguranca: agente nao modifica o SAP</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- B2B2B Visual -->
+            <div class="b2b2b reveal">
+                <h3 class="b2b2b-title">Modelo B2B2B</h3>
+                <div class="b2b2b-flow">
+                    <div class="b2b2b-box b2b2b-saplink">
+                        <strong>SAPLINK</strong>
+                        <span>Plataforma SaaS</span>
+                    </div>
+                    <div class="b2b2b-arrow">vende para &#10132;</div>
+                    <div class="b2b2b-box b2b2b-consul">
+                        <strong>Consultoria SAP</strong>
+                        <span>Usa como ferramenta</span>
+                    </div>
+                    <div class="b2b2b-arrow">atende &#10132;</div>
+                    <div class="b2b2b-box b2b2b-client">
+                        <strong>Empresa (Cliente Final)</strong>
+                        <span>Ve relatorio white-label</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section class="section" id="planos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Planos</span>
+                <h2 class="section-title">Precos pensados para consultorias brasileiras</h2>
+                <p class="section-sub">Pague pelo numero de clientes que voce gerencia. Sem surpresas.</p>
+                <div class="badge-launch">Precos de lancamento — valores podem mudar apos o periodo inicial</div>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <div class="pricing-name">Starter</div>
+                    <div class="pricing-price">R$ 1.200<span>/mes</span></div>
+                    <div class="pricing-clients">Ate 5 clientes</div>
+                    <p class="pricing-desc">Para consultorias pequenas comecando a profissionalizar o monitoramento.</p>
+                    <ul class="pricing-features">
+                        <li>&#10003; Dashboard multi-cliente</li>
+                        <li>&#10003; Health Score por cliente</li>
+                        <li>&#10003; Alertas email</li>
+                        <li>&#10003; 50 analises IA/mes</li>
+                        <li>&#10003; Relatorios basicos</li>
+                        <li class="pricing-no">&#10007; White-label</li>
+                        <li class="pricing-no">&#10007; WhatsApp alerts</li>
+                        <li class="pricing-no">&#10007; Dead Code Scanner</li>
+                    </ul>
+                    <a href="#lista-espera" class="btn btn-outline">Quero ser avisado</a>
+                </div>
+
+                <div class="pricing-card pricing-card-popular reveal">
+                    <div class="pricing-popular-badge">Mais Popular</div>
+                    <div class="pricing-name">Pro</div>
+                    <div class="pricing-price">R$ 2.800<span>/mes</span></div>
+                    <div class="pricing-clients">Ate 15 clientes</div>
+                    <p class="pricing-desc">Para consultorias em crescimento que querem escalar com qualidade.</p>
+                    <ul class="pricing-features">
+                        <li>&#10003; Tudo do Starter</li>
+                        <li>&#10003; 200 analises IA/mes</li>
+                        <li>&#10003; Alertas WhatsApp</li>
+                        <li>&#10003; Relatorios white-label</li>
+                        <li>&#10003; Dead Code Scanner</li>
+                        <li>&#10003; SLA por integracao</li>
+                        <li class="pricing-no">&#10007; API publica</li>
+                        <li class="pricing-no">&#10007; Modo migracao</li>
+                    </ul>
+                    <a href="#lista-espera" class="btn btn-primary">Quero ser avisado</a>
+                </div>
+
+                <div class="pricing-card reveal">
+                    <div class="pricing-name">Scale</div>
+                    <div class="pricing-price">R$ 5.500<span>/mes</span></div>
+                    <div class="pricing-clients">Ate 40 clientes</div>
+                    <p class="pricing-desc">Para consultorias grandes com operacao madura e muitos clientes ativos.</p>
+                    <ul class="pricing-features">
+                        <li>&#10003; Tudo do Pro</li>
+                        <li>&#10003; 500 analises IA/mes</li>
+                        <li>&#10003; API publica completa</li>
+                        <li>&#10003; Modo migracao S/4HANA</li>
+                        <li>&#10003; Webhooks</li>
+                        <li>&#10003; Suporte prioritario</li>
+                        <li>&#10003; Onboarding dedicado</li>
+                        <li class="pricing-no">&#10007; Marca propria</li>
+                    </ul>
+                    <a href="#lista-espera" class="btn btn-outline">Quero ser avisado</a>
+                </div>
+
+                <div class="pricing-card reveal">
+                    <div class="pricing-name">White-Label</div>
+                    <div class="pricing-price">R$ 9.000+<span>/mes</span></div>
+                    <div class="pricing-clients">Ilimitado</div>
+                    <p class="pricing-desc">Para revendedores estrategicos. O SAPLINK com a sua marca, como se fosse seu.</p>
+                    <ul class="pricing-features">
+                        <li>&#10003; Tudo do Scale</li>
+                        <li>&#10003; Clientes ilimitados</li>
+                        <li>&#10003; Analises IA ilimitadas</li>
+                        <li>&#10003; Sua marca no portal</li>
+                        <li>&#10003; Seu dominio customizado</li>
+                        <li>&#10003; API com sua chave</li>
+                        <li>&#10003; SLA dedicado</li>
+                        <li>&#10003; Gerente de conta</li>
+                    </ul>
+                    <a href="#lista-espera" class="btn btn-outline">Fale conosco</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section section-dark" id="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Roadmap</span>
+                <h2 class="section-title">Onde estamos e para onde vamos</h2>
+                <p class="section-sub">Transparencia total sobre o desenvolvimento. Acompanhe nossa evolucao.</p>
+            </div>
+
+            <div class="roadmap-timeline">
+                <div class="roadmap-item roadmap-done reveal">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-status">Concluido</div>
+                        <h3>Fase 1 — Pesquisa & Validacao</h3>
+                        <p>Mapeamento das 5 dores principais, analise de concorrencia, definicao do modelo B2B2B, especificacao tecnica completa com 8 modulos.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-done reveal">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-status">Concluido</div>
+                        <h3>Fase 2 — MVP Visual & Spec</h3>
+                        <p>Prototipo visual do dashboard, documento de especificacao completo (8 capitulos, 12 sprints planejados), definicao de stack tecnica.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-current reveal">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-status">Em Andamento</div>
+                        <h3>Fase 3 — Desenvolvimento Core</h3>
+                        <p>Auth & multi-tenancy, agente de coleta Docker, Health Monitor com score em tempo real, dashboard multi-cliente funcional.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-planned reveal">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-status">Planejado</div>
+                        <h3>Fase 4 — IA & Alertas</h3>
+                        <p>Motor de IA diagnostica com Claude, sistema de alertas multi-canal (WhatsApp, email), dead code scanner, SLA por integracao.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-planned reveal">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-status">Planejado</div>
+                        <h3>Fase 5 — White-label & Billing</h3>
+                        <p>Relatorios PDF com marca da consultoria, portal do cliente final, sistema de cobranca integrado, API publica.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-planned reveal">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-status">Planejado</div>
+                        <h3>Fase 6 — Lancamento & Scale</h3>
+                        <p>Beta com 5 consultorias parceiras, ajustes baseados em feedback real, lancamento publico, modo migracao S/4HANA.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LISTA DE ESPERA -->
+    <section class="section" id="lista-espera">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Lista de Espera</span>
+                <h2 class="section-title">Seja um dos primeiros a usar o SAPLINK</h2>
+                <p class="section-sub">Estamos em desenvolvimento ativo. Entre na lista para ter acesso antecipado e condicoes exclusivas de lancamento.</p>
+            </div>
+
+            <div class="waitlist-wrapper reveal">
+                <div class="waitlist-benefits">
+                    <div class="waitlist-benefit">
+                        <span>&#127775;</span> Acesso antecipado ao beta
+                    </div>
+                    <div class="waitlist-benefit">
+                        <span>&#128176;</span> Desconto exclusivo de lancamento
+                    </div>
+                    <div class="waitlist-benefit">
+                        <span>&#129309;</span> Influencie o produto com feedback direto
+                    </div>
+                    <div class="waitlist-benefit">
+                        <span>&#128274;</span> Vagas limitadas para a primeira turma
+                    </div>
+                </div>
+
+                <form class="waitlist-form" id="waitlistForm" action="https://formspree.io/f/placeholder" method="POST">
+                    <div class="form-group">
+                        <label for="name">Seu nome</label>
+                        <input type="text" id="name" name="name" placeholder="Ex: Joao Silva" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Seu melhor email</label>
+                        <input type="email" id="email" name="email" placeholder="joao@consultoria.com.br" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Nome da consultoria</label>
+                        <input type="text" id="company" name="company" placeholder="Ex: SAP Solutions Brasil" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">Entrar na Lista de Espera</button>
+                    <p class="form-note">Sem spam. Voce recebera apenas atualizacoes sobre o lancamento do SAPLINK.</p>
+                </form>
+
+                <div class="waitlist-success" id="waitlistSuccess" style="display:none;">
+                    <div class="success-icon">&#10003;</div>
+                    <h3>Voce esta na lista!</h3>
+                    <p>Obrigado pelo interesse. Vamos te avisar assim que o SAPLINK estiver pronto para os primeiros parceiros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">&#9670;</span> SAPLINK
+                    </div>
+                    <p>Integration Health Monitor para consultorias SAP. Monitoramento, diagnostico com IA e relatorios white-label.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Produto</h4>
+                    <a href="#como-funciona">Como Funciona</a>
+                    <a href="#funcionalidades">Funcionalidades</a>
+                    <a href="#planos">Planos</a>
+                    <a href="#roadmap">Roadmap</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <a href="#lista-espera">Lista de Espera</a>
+                    <a href="#problema">Sobre o Problema</a>
+                    <a href="#para-quem">Para Quem</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SAPLINK. Todos os direitos reservados.</p>
+                <p>Feito no Brasil para consultorias SAP brasileiras.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
