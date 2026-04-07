@@ -1271,7 +1271,7 @@ img {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
     gap: 48px;
     margin-bottom: 48px;
 }
@@ -1290,6 +1290,29 @@ img {
     color: var(--text-muted);
     max-width: 300px;
     line-height: 1.7;
+}
+
+.footer-cjl {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.footer-cjl a {
+    color: var(--primary-light);
+    transition: var(--transition);
+}
+
+.footer-cjl a:hover {
+    color: var(--text-heading);
+}
+
+.footer-bottom a {
+    color: var(--primary-light);
+    transition: var(--transition);
+}
+
+.footer-bottom a:hover {
+    color: var(--text-heading);
 }
 
 .footer-links h4 {
